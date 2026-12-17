@@ -1,0 +1,222 @@
+{
+    "library": {
+        "The Basics": {
+            "entries": [
+                {
+                    "title": "Anarchism: What it is and what it ain't",
+                    "description": "Published by the [Sprout Anarchist Collective](https://www.sproutdistro.com/)",
+                    "urls": {
+                        "PDF": "https://archive.org/download/AnarchismWhatItIsWhatItAint/anarchism_aint-SCREEN.pdf",
+                        "Imposed PDF": "https://archive.org/download/AnarchismWhatItIsWhatItAint/anarchism_aint.pdf"
+                    }
+                },
+                {
+                    "title": "Life Without Law",
+                    "description": "An introduction to anarchist politics published by Strangers in a Tangled Wilderness.",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/strangers-in-a-tangled-wilderness-life-without-law",
+                        "Imposed PDF": "https://archive.org/details/anarchy_Life_Without_Law"
+                    }
+                },
+                {
+                    "title": "Mutual Aid: Solidarity in Action",
+                    "description": "Created by Boise Mutual Aid",
+                    "urls": {
+                        "Imposed PDF": "https://mutualaiddisasterrelief.org/wp-content/uploads/2021/06/Mutual-Aid-Solidarity-in-Action-BMA-PRINT.pdf"
+                    }
+                },
+                {
+                    "title": "What is Mutual Aid?",
+                    "description": "The script of a sub.media video explaining the basics of mutual aid.",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/sub-media-what-is-mutual-aid"
+                    }
+                },
+                {
+                    "title": "On Conflict and Consensus",
+                    "description": "A manual which describes a model of consensus called \"Formal Consensus\", which is the foundation for consensus used by many Food Not Bombs groups.",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/c-t-butler-and-amy-rothstein-on-conflict-and-consensus-a-handbook-on-formal-consensus-decisionm"
+                    }
+                }
+            ]
+        },
+        "Decolonization": {
+            "description": "Texts on Indigenous rights and decolonization",
+            "entries": [
+                {
+                    "title": "Colonization and Decolonization",
+                    "description": "A manual for Indigenous liberation in the 21st century by zigzag",
+                    "urls": {
+                        "Imposed PDF": "https://archive.org/details/ColonizationAndDecolonization"
+                    }
+                },
+                {
+                    "title": "Heal the People, Heal the Land",
+                    "description": "A zine published by Unistot'en camp, describing their history and mission.",
+                    "urls": {
+                        "PDF": "https://unistoten.camp/wp-content/uploads/2019/01/UZINE_View.pdf"
+                    }
+                },
+                {
+                    "title": "Reconciliation is Dead",
+                    "description": "A call for revolt after the raid by tawinikay, published by aphikono distro.",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/tawinikay-reconciliation-is-dead",
+                        "Imposed PDF": "https://north-shore.info/wp-content/uploads/2020/12/reconciliation-is-dead.pdf"
+                    }
+                },
+                {
+                    "title": "Accomplices Not Allies",
+                    "description": "Abolishing the ally industrial complex: An Indigenous Perspective from [indigenousaction.org](https://indigenousaction.org/)",
+                    "urls": {
+                        "Text": "https://www.indigenousaction.org/accomplices-not-allies-abolishing-the-ally-industrial-complex/",
+                        "Imposed PDF": "https://archive.org/details/AccomplicesNotAlliesAbolishingTheAllyIndustrialComplex/"
+                    }
+                },
+                {
+                    "title": "Fascism and Antifascism: A Decolonial Perspective",
+                    "description": "By Enaēmaehkiw Wākecānāpaew Kesīqnaeh",
+                    "urls": {
+                        "Text": "https://www.indigenousaction.org/zine-fascism-anti-fascism-a-decolonial-perspective/",
+                        "Imposed PDF": "https://archive.org/details/fash-anti-fash"
+                    }
+                },
+                {
+                    "title": "Settler Sexuality",
+                    "description": "Resistance to state-sanctioned violence, reclamation of anti-colonial knowledges and liberation for all: An Indigenous Feminist Zine, from K'é Infoshop in Tségháhoodzání, Dinétah",
+                    "urls": {
+                        "Text": "https://keinfoshop.org/zines/settler-sexuality.htm",
+                        "PDF": "https://archive.org/details/settler-sexuality-read/"
+                    }
+                },
+                {
+                    "title": "Rethinking the Apocalypse: An Indigenous Anti-Futurist Manifesto",
+                    "description": "Published by [indigenousaction.org](https://indigenousaction.org/)",
+                    "urls": {
+                        "Text": "https://www.indigenousaction.org/rethinking-the-apocalypse-an-indigenous-anti-futurist-manifesto/",
+                        "PDF": "https://archive.org/details/indigenousaction_2020_rethinking/indigenousaction_2020_rethinking",
+                        "Imposed PDF": "https://archive.org/details/indigenousaction_2020_rethinking/indigenousaction_2020_rethinking_print/"
+                    }
+                },
+                {
+                    "title": "Indigeneity, Sovereignty, Anarchy: A Dialog With Many Voices",
+                    "description": "Interview with Gord Hill and Alan Antliff, published by the Anarchist Developments in Cultural Studies, 2021.1",
+                    "urls": {
+                        "PDF": "https://journals.uvic.ca/index.php/adcs/article/view/20173/8931"
+                    }
+                },
+                {
+                    "title": "Truth and Reconciliation Commission: Calls to Action",
+                    "description": "If you belong to or involved in the leadership of a governmental organization, post-secondary institution, the health-care system, the Federation of Law Societies of Canada, a law school, Library and Archives Canada, an archive organization, a Canadian journalism program, a sports organization, the corporate sector of Canada, a church party or are the Pope, here are actions you can take towards reconciliation.",
+                    "urls": {
+                        "PDF": "https://nctr.ca/wp-content/uploads/2021/01/Calls_to_Action_English2.pdf"
+                    }
+                }
+            ]
+        },
+        "Feminism": {
+            "description": "Texts on feminism, patriarchy, and trauma",
+            "entries": [
+                {
+                    "title": "Understanding Patriarchy",
+                    "description": "An essay by bell hooks",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/bell-hooks-understanding-patriarchy"
+                    }
+                },
+                {
+                    "title": "Supporting A Survivor of Sexual Assault",
+                    "description": "Prepared through a collaborative effort by UBUNTU and Men Against Rape Culture",
+                    "urls": {
+                        "Imposed PDF": "https://ia902807.us.archive.org/5/items/SupportingASurvivorOfSexualAssault/supporting_a_survivor.pdf"
+                    }
+                },
+                {
+                    "title": "Let's Talk About Consent Baby",
+                    "description": "A short introduction to the topic of consent added to Sprout Distro in 2013.",
+                    "urls": {
+                        "Imposed PDF": "https://archive.org/details/LetsTalkAboutConsent/"
+                    }
+                },
+                {
+                    "title": "Ask First!",
+                    "description": "Resources for Supporters, Survivors, and Perpetrators of Sexual Assault.",
+                    "urls": {
+                        "Imposed PDF": "https://archive.org/details/anarchy_Ask_First/"
+                    }
+                },
+                {
+                    "title": "DIY Guide to Preventing Sexual Assault",
+                    "description": "It is up to each of us to prevent sexual assault in our community.",
+                    "urls": {
+                        "Imposed PDF": "https://archive.org/details/DiyGuideToPreventingSexualAssault/"
+                    }
+                },
+                {
+                    "title": "The Broken Teapot",
+                    "description": "An essay by anonymous about recovering from trauma.",
+                    "urls": {
+                        "Text": "https://theanarchistlibrary.org/library/anonymous-the-broken-teapot"
+                    }
+                }
+            ]
+        },
+        "Other Resources": {
+            "description": "Other useful resources on various topics",
+            "entries": [
+                {
+                    "title": "Community Supports",
+                    "description": "A list of the most helpful resources for low-income and unhoused folk in the city of Edmonton. Please don't ever think you're alone. For fire and medical emergencies, dial 911. We do not recommend calling the police. If you are not in an emergency but need guidance on services, contact foodnotbombsedmonton@gmail.com or the 211 hotline.",
+                    "urls": {
+                        "&Google Doc": "links.community-resources"
+                    }
+                },
+                {
+                    "title": "Know Your Rights",
+                    "description": "A citizen's guide to dealing with the police produced by the [Canadian Civil Liberties Association](https://ccla.org/).",
+                    "urls": {
+                        "PDF": "https://ccla.org/wp-content/uploads/2021/09/Know-Your-Rights-Booklet.pdf"
+                    }
+                },
+                {
+                    "title": "Gardening 101",
+                    "description": "Nicole of Veg in YEG was kind enough to share some of her gardening knowledge with us! Here are some notes from the session.",
+                    "urls": {
+                        "Google Doc": "https://docs.google.com/document/d/1Zy_fyWmIfHrkPR2cFZd07FNd5iEPzAFaZ1xRaMD7acU/edit"
+                    }
+                },
+                {
+                    "title": "The Anarchist Cookbook",
+                    "description": "A cookbook for a world free of rulers, repression, and corporate domination.",
+                    "urls": {
+                        "PDF": "https://www.foodnotbombs.net/a.%20Anarchist%20Cookbook%20interior%207-30-15-1.pdf"
+                    }
+                },
+                {
+                    "title": "Hungry for Peace",
+                    "description": "How you can help end poverty and war with Food Not Bombs by Keith McHenry",
+                    "urls": {
+                        "PDF": "https://archive.org/details/Hungry_for_Peace"
+                    }
+                },
+                {
+                    "title": "An Activist's Guide to Basic First Aid",
+                    "description": "Published by Black Cross Health Care Collective",
+                    "urls": {
+                        "PDF": "https://archive.org/details/AnActivistsGuideToBasicFirstAid/activists_guide_basic_first_aid-SCREEN/",
+                        "Imposed PDF": "https://archive.org/details/AnActivistsGuideToBasicFirstAid/activists_guide_basic_first_aid/"
+                    }
+                },
+                {
+                    "title": "10 Steps to Setting Up a Blockade",
+                    "description": "An introduction to the topic of blockades.",
+                    "urls": {
+                        "PDF": "https://archive.org/details/10StepsForSettingUpABlockade/10-steps-blockade-SCREEN/",
+                        "Imposed PDF": "https://archive.org/details/10StepsForSettingUpABlockade/10-steps-blockade-IMPOSED/"
+                    }
+                }
+            ]
+        }
+    }
+}
