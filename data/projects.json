@@ -32,7 +32,7 @@
             "actions": [
                 {
                     "label": "Request a Cake",
-                    "disabled": false,
+                    "disabled": true,
                     "target": "_blank",
                     "&url": "links.forms.birthday-club"
                 },
